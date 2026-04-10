@@ -1,0 +1,2 @@
+*.sim filter=lfs diff=lfs merge=lfs -text
+*.x_t filter=lfs diff=lfs merge=lfs -text
